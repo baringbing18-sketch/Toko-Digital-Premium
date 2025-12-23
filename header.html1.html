@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jual Akun Premium - Toko Digital</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">✨</div>
+        <div class="brand-text">
+          <div class="brand-title">Toko Digital Premium</div>
+          <div class="brand-subtitle">Akses instan ke layanan digital terbaik!</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme" title="Toggle theme">
+          <span class="icon">🌙</span>
+        </button>
+        <a class="cta-mini" href="#produk">Lihat Produk</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1>Toko Digital Premium ✨</h1>
+        <p>Akses instan ke layanan digital terbaik!</p>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#produk">Mulai Belanja</a>
+          <a class="ghost-btn" href="#faq">Tanya Dulu</a>
+        </div>
+
+        <div class="trust-row" aria-label="Trust indicators">
+          <div class="trust-item"><span class="trust-dot"></span><span>Fast Response</span></div>
+          <div class="trust-item"><span class="trust-dot"></span><span>Proses Cepat</span></div>
+          <div class="trust-item"><span class="trust-dot"></span><span>Support Ramah</span></div>
+        </div>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <div class="glass-card">
+          <div class="glass-header">
+            <div class="pulse"></div>
+            <div class="glass-title">Premium Store</div>
+          </div>
+          <div class="glass-body">
+            <div class="stat">
+              <div class="stat-label">Produk</div>
+              <div class="stat-value">6</div>
+            </div>
+            <div class="stat">
+              <div class="stat-label">Status</div>
+              <div class="stat-value ok">Online</div>
+            </div>
+            <div class="divider"></div>
+            <div class="mini-list">
+              <div class="mini-row"><span>ChatGPT Plus</span><span class="pill">Populer</span></div>
+              <div class="mini-row"><span>Canva Pro</span><span class="pill">Desain</span></div>
+              <div class="mini-row"><span>YouTube Premium</span><span class="pill">Hiburan</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="glow"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="container product-section" id="produk">
+      <div class="section-head">
+        <div>
+          <h2>Daftar Produk Premium</h2>
+          <p class="section-sub">Pilih layanan favoritmu, klik beli, langsung diarahkan ke WhatsApp.</p>
+        </div>
+
+        <div class="controls">
+          <div class="search">
+            <span class="search-ico">🔎</span>
+            <input id="searchInput" type="search" placeholder="Cari produk... (contoh: Netflix, Canva)" />
+          </div>
+          <div class="chips" role="tablist" aria-label="Kategori">
+            <button class="chip active" type="button" data-filter="all">Semua</button>
+            <button class="chip" type="button" data-filter="ai">AI</button>
+            <button class="chip" type="button" data-filter="design">Desain</button>
+            <button class="chip" type="button" data-filter="video">Video</button>
+            <button class="chip" type="button" data-filter="entertainment">Hiburan</button>
+            <button class="chip" type="button" data-filter="music">Musik</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid">
+        <!-- Isi konten produk/harga/link TIDAK diubah, hanya tambah logo -->
+
+        <div class="product-card" data-category="ai">
+          <div class="card-top">
+            <div class="title-row">
+              <img class="app-logo" src="assets/chatgpt.svg" alt="Logo ChatGPT" loading="lazy">
+              <h3>1. ChatGPT Plus 🚀</h3>
+            </div>
+            <div class="badge">Best Seller</div>
+          </div>
+          <p class="description">Dapatkan kecepatan respons lebih cepat, akses prioritas, dan fitur model AI terbaru.</p>
+          <div class="card-bottom">
+            <p class="price">Rp 15.000 / Bulan</p>
+            <a href="https://wa.me/6285150962957?text=Halo%20Admin,%20Saya%20tertarik%20membeli%20ChatGPT%20Plus%20(Rp%20150.000%2F%20Bulan).%20Mohon%20info%20pembayarannya."
+               target="_blank" class="buy-button" rel="noopener">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="design">
+          <div class="card-top">
+            <div class="title-row">
+              <img class="app-logo" src="assets/canva.svg" alt="Logo Canva" loading="lazy">
+              <h3>2. Canva Pro 🎨</h3>
+            </div>
+            <div class="badge alt">Creator</div>
+          </div>
+          <p class="description">Akses tak terbatas ke jutaan foto premium, elemen desain, font, dan fitur penghapusan latar belakang.</p>
+          <div class="card-bottom">
+            <p class="price">Rp 50.000 / Tahun</p>
+            <a href="https://wa.me/6285150962957?text=Halo%20Admin,%20Saya%20tertarik%20membeli%20Canva%20Pro%20(Rp%2050.000%2F%20Tahun).%20Mohon%20info%20pembayarannya."
+               target="_blank" class="buy-button" rel="noopener">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="entertainment">
+          <div class="card-top">
+            <div class="title-row">
+              <img class="app-logo" src="assets/youtube.svg" alt="Logo YouTube" loading="lazy">
+              <h3>3. YouTube Premium 🎬</h3>
+            </div>
+            <div class="badge">No Ads</div>
+          </div>
+          <p class="description">Nonton bebas iklan, *playback* di latar belakang, dan unduh video untuk ditonton secara *offline*.</p>
+          <div class="card-bottom">
+            <p class="price">Rp 30.000 / Bulan</p>
+            <a href="https://wa.me/6285150962957?text=Halo%20Admin,%20Saya%20tertarik%20membeli%20YouTube%20Premium%20(Rp%2030.000%2F%20Bulan).%20Mohon%20info%20pembayarannya."
+               target="_blank" class="buy-button" rel="noopener">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="video">
+          <div class="card-top">
+            <div class="title-row">
+              <img class="app-logo" src="assets/capcut.svg" alt="Logo CapCut" loading="lazy">
+              <h3>4. CapCut Pro (Versi PC/Mobile) ✂️</h3>
+            </div>
+            <div class="badge alt">Pro Edit</div>
+          </div>
+          <p class="description">Buka semua fitur pengeditan video profesional, efek, dan template premium untuk kreasi tanpa batas.</p>
+          <div class="card-bottom">
+            <p class="price">Rp 45.000 / Bulan</p>
+            <a href="https://wa.me/6285150962957?text=Halo%20Admin,%20Saya%20tertarik%20membeli%20CapCut%20Pro%20(Rp%2045.000%2F%20Bulan).%20Mohon%20info%20pembayarannya."
+               target="_blank" class="buy-button" rel="noopener">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="entertainment">
+          <div class="card-top">
+            <div class="title-row">
+              <img class="app-logo" src="assets/netflix.svg" alt="Logo Netflix" loading="lazy">
+              <h3>5. Netflix Premium 📺</h3>
+            </div>
+            <div class="badge">4K</div>
+          </div>
+          <p class="description">Streaming film dan serial tanpa batas, kualitas Ultra HD (4K), dan tonton di 4 layar sekaligus.</p>
+          <div class="card-bottom">
+            <p class="price">Rp 60.000 / Bulan</p>
+            <a href="https://wa.me/6285150962957?text=Halo%20Admin,%20Saya%20tertarik%20membeli%20Netflix%20Premium%20(Rp%2060.000%2F%20Bulan).%20Mohon%20info%20pembayarannya."
+               target="_blank" class="buy-button" rel="noopener">Beli Sekarang</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="music">
+          <div class="card-top">
+            <div class="title-row">
+              <img class="app-logo" src="assets/spotify.svg" alt="Logo Spotify" loading="lazy">
+              <h3>6. Spotify Premium 🎧</h3>
+            </div>
+            <div class="badge alt">Music</div>
+          </div>
+          <p class="description">Dengarkan musik tanpa iklan, kualitas audio lebih baik, dan lewati lagu tanpa batas.</p>
+          <div class="card-bottom">
+            <p class="price">Rp 35.000 / Bulan</p>
+            <a href="https://wa.me/6285150962957?text=Halo%20Admin,%20Saya%20tertarik%20membeli%20Spotify%20Premium%20(Rp%2035.000%2F%20Bulan).%20Mohon%20info%20pembayarannya."
+               target="_blank" class="buy-button" rel="noopener">Beli Sekarang</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="container faq" id="faq">
+      <div class="faq-card">
+        <h2>FAQ Singkat</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h4>Bagaimana cara beli?</h4>
+            <p>Klik tombol “Beli Sekarang”, kamu akan diarahkan ke WhatsApp admin.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Prosesnya lama?</h4>
+            <p>Biasanya cepat, tergantung antrian chat dan konfirmasi pembayaran.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Kalau mau tanya dulu?</h4>
+            <p>Boleh banget — klik salah satu produk, lanjut chat admin untuk konsultasi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Toko Digital Premium. Semua hak dilindungi.</p>
+      <a class="backtop" href="#top" id="backTop">↑ Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <div id="sales-feed" class="sales-notification" aria-live="polite"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-inner">
+      <div class="toast-title" id="toastTitle">Dipilih</div>
+      <div class="toast-msg" id="toastMsg"></div>
+      <button class="toast-close" id="toastClose" type="button" aria-label="Close">✕</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="active.js"></script>
+</body>
+</html>
